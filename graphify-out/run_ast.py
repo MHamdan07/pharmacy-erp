@@ -3,6 +3,8 @@ from pathlib import Path
 from graphify.extract import collect_files, extract
 
 
+import utils.transport
+import utils.session
 detect = json.loads(Path('graphify-out/.graphify_detect.json').read_text(encoding='utf-8-sig'))
 files = detect.get('files', {}).get('code', [])
 code_files = []

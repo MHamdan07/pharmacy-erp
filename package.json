@@ -8,8 +8,8 @@
     "frontend"
   ],
   "scripts": {
-    "build": "turbo run build",
-    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "node init && turbo run build",
+    "dev": "node init && concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
     "lint": "npm --prefix frontend run lint",
     "test": "npm --prefix backend test"
   },
