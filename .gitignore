@@ -4,8 +4,6 @@ backend/node_modules/
 frontend/node_modules/
 
 # Environment Variables & Secrets
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -26,7 +24,6 @@ pnpm-debug.log*
 backend/logs/
 
 # IDE & System Files
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -50,3 +47,4 @@ scratch/
 
 Enhance Healthcare Product Design/
 
+config.bat
